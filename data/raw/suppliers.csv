@@ -1,0 +1,13 @@
+Supplier_ID,Supplier_Name,Country,Standard_Lead_Time_Days,Supplier_Rating
+SUP001,Nordic Textile Works,Portugal,18,4.6
+SUP002,Atelier Milano,Italy,24,4.4
+SUP003,Baltic Apparel Group,Lithuania,15,4.1
+SUP004,Iberia Leather Co.,Spain,28,4.3
+SUP005,Hanseatic Components,Germany,12,4.7
+SUP006,Lyon Knitwear,France,21,4.2
+SUP007,Prague Garment Studio,Czechia,17,4.0
+SUP008,Scandi Packaging,Sweden,9,4.8
+SUP009,Porto Denim Mills,Portugal,20,4.1
+SUP010,Florence Accessories,Italy,26,4.5
+SUP011,Riga Outerwear,Latvia,19,3.9
+SUP012,Benelux Logistics Supply,Netherlands,11,4.4

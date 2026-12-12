@@ -1,0 +1,26 @@
+{
+  "bundle": {
+    "name": "fashion-retail-supply-chain"
+  },
+  "resources": {
+    "jobs": {
+      "supply_chain_pipeline": {
+        "name": "Fashion Retail Supply Chain Medallion Pipeline",
+        "tasks": [
+          {
+            "task_key": "medallion_pipeline",
+            "notebook_task": {
+              "notebook_path": "/Shared/supply_chain_medallion_pipeline"
+            },
+            "existing_cluster_id": "${var.cluster_id}"
+          }
+        ]
+      }
+    }
+  },
+  "variables": {
+    "cluster_id": {
+      "description": "Existing Databricks cluster ID"
+    }
+  }
+}

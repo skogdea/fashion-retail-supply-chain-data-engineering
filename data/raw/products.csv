@@ -1,0 +1,26 @@
+Product_ID,Product_Name,Category,Season,Supplier_ID,Unit_Cost_EUR,Retail_Price_EUR
+PRD001,Wool Coat Black,Outerwear,AW26,SUP004,99.21,210.08
+PRD002,Puffer Jacket Navy,Outerwear,SS26,SUP008,49.1,107.91
+PRD003,Trench Coat Grey,Outerwear,SS26,SUP012,103.94,283.19
+PRD004,Bomber Jacket Ecru,Outerwear,SS26,SUP004,92.99,197.35
+PRD005,Rain Jacket Olive,Outerwear,SS26,SUP008,45.77,112.31
+PRD006,Wool Jumper Black,Knitwear,Core,SUP007,89.28,232.24
+PRD007,Cardigan Navy,Knitwear,Core,SUP011,87.21,196.6
+PRD008,Ribbed Top Grey,Knitwear,SS26,SUP003,53.33,144.44
+PRD009,Cashmere Scarf Ecru,Knitwear,SS26,SUP007,106.66,249.39
+PRD010,Merino Beanie Olive,Knitwear,SS26,SUP011,45.34,119.45
+PRD011,Cotton Shirt Black,Tops,AW26,SUP010,29.78,64.55
+PRD012,Silk Blouse Navy,Tops,Core,SUP002,94.67,252.29
+PRD013,Graphic T-shirt Grey,Tops,AW26,SUP006,76.35,167.01
+PRD014,Linen Top Ecru,Tops,Core,SUP010,28.01,64.57
+PRD015,Oversized Shirt Olive,Tops,Core,SUP002,96.55,260.99
+PRD016,Straight-leg Trousers Black,Bottoms,Core,SUP001,42.42,91.15
+PRD017,Wide-leg Jeans Navy,Bottoms,SS26,SUP005,46.94,108.08
+PRD018,Tailored Shorts Grey,Bottoms,AW26,SUP009,126.63,342.73
+PRD019,Midi Skirt Ecru,Bottoms,AW26,SUP001,53.3,135.65
+PRD020,Denim Skirt Olive,Bottoms,Core,SUP005,38.66,90.8
+PRD021,Leather Belt Black,Accessories,Core,SUP004,51.91,143.05
+PRD022,Crossbody Bag Navy,Accessories,Core,SUP008,27.07,68.88
+PRD023,Tote Bag Grey,Accessories,AW26,SUP012,110.6,244.91
+PRD024,Wool Hat Ecru,Accessories,Core,SUP004,52.28,143.65
+PRD025,Leather Wallet Olive,Accessories,SS26,SUP008,88.73,228.86
