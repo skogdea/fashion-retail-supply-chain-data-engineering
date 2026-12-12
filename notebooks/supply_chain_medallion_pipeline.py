@@ -338,3 +338,39 @@ display(
     )
     .orderBy("Days_Late", ascending=False)
 )
+
+# COMMAND ----------
+
+category_purchase_summary = spark.table(
+    f"{CATALOG}.{GOLD_SCHEMA}.category_purchase_summary"
+)
+
+print("Row count:", category_purchase_summary.count())
+
+category_purchase_summary.printSchema()
+
+display(category_purchase_summary)
+
+# COMMAND ----------
+
+inventory_health = spark.table(
+    f"{CATALOG}.{GOLD_SCHEMA}.inventory_health"
+)
+
+print("Row count:", inventory_health.count())
+
+inventory_health.printSchema()
+
+display(inventory_health)
+
+# COMMAND ----------
+
+supplier_delivery_performance = spark.table(
+    f"{CATALOG}.{GOLD_SCHEMA}.supplier_delivery_performance"
+)
+
+print("Row count:", supplier_delivery_performance.count())
+
+supplier_delivery_performance.printSchema()
+
+display(supplier_delivery_performance)
